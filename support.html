@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ / Destek — LessonTab</title>
+  <meta name="description" content="Official support and frequently asked questions for LessonTab (com.respectstudio.lessontab) by Respect Studio." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #0f172a;
+      --pill-bg: #e0e7ff;
+      --pill-text: #1e293b;
+      --warn-bg: #fef3c7;
+      --warn-text: #78350f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080d18;
+        --surface: #101828;
+        --surface-alt: #131d30;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #233046;
+        --primary: #60a5fa;
+        --pill-bg: #1e3a8a;
+        --pill-text: #dbeafe;
+        --warn-bg: #3a2207;
+        --warn-text: #fde68a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .back-link {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .lang-pills {
+      display: flex;
+      gap: 8px;
+    }
+    .pill {
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      border: 1px solid var(--border);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    strong { color: var(--text); }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .notice {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 14px;
+      margin-top: 12px;
+    }
+    a { color: var(--primary); }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <a class="back-link" href="./index.html">← LessonTab Home</a>
+      <div class="lang-pills">
+        <a class="pill" href="#en">English</a>
+        <a class="pill" href="#tr">Türkçe</a>
+      </div>
+    </nav>
+
+    <header class="card">
+      <h1>Support &amp; FAQ / Destek — LessonTab</h1>
+      <p class="subtitle">
+        <strong>Developer:</strong> Respect Studio •
+        <strong>Package ID:</strong> <code>com.respectstudio.lessontab</code> •
+        <strong>Version:</strong> 1.0
+      </p>
+    </header>
+
+    <section id="en" class="card" lang="en">
+      <h1>Support &amp; Frequently Asked Questions (English)</h1>
+
+      <h2>1. Restoring Your Pro Purchase</h2>
+      <p>
+        LessonTab Pro (Product ID: <code>pro_lifetime_unlock</code>) is a one-time, lifetime Google Play purchase tied to your Google account.
+      </p>
+      <ul>
+        <li>If you switch devices or reinstall LessonTab, sign in to Google Play with the same Google account and tap <strong>Settings → Restore Purchases</strong>.</li>
+        <li>If a payment is still marked <strong>Pending</strong> by Google Play, Pro unlocks automatically as soon as Play confirms the transaction.</li>
+      </ul>
+
+      <h2>2. Encrypted Backups (<code>.tutbak</code>)</h2>
+      <ul>
+        <li><strong>Export:</strong> Open <strong>Settings → Export Encrypted Backup (.tutbak)</strong>, choose a folder, and set a backup password. Backups are encrypted locally with AES-256-GCM.</li>
+        <li><strong>Restore:</strong> Open <strong>Settings → Restore from Backup</strong>, pick your <code>.tutbak</code> file, and enter your password. Restoring replaces the current local ledger.</li>
+      </ul>
+      <div class="notice">
+        <strong>Important:</strong> Because LessonTab is 100% offline with zero servers, forgotten backup passwords cannot be recovered or reset. Keep your password stored safely.
+      </div>
+
+      <h2>3. Packages, Makeups &amp; Balances</h2>
+      <ul>
+        <li><strong>Packages:</strong> Package-mode students consume lessons from their oldest active package first. When all lessons are completed or cancelled-charged, you can add a new package anytime.</li>
+        <li><strong>Cancelling / Deleting a Package:</strong> Packages with zero linked lessons are deleted permanently; packages with linked lessons are marked <strong>Cancelled</strong> and excluded from debt.</li>
+        <li><strong>Tutor Payment Details:</strong> Add your recipient name and IBAN/payment handle under <strong>Settings → Payment Info</strong> to append them automatically to WhatsApp and PDF summaries whenever a student has an unpaid balance.</li>
+      </ul>
+
+      <h2>4. Privacy &amp; Data Deletion</h2>
+      <p>
+        All data stays exclusively on your device. Review our <a href="./privacy-policy.html">Privacy Policy</a> or follow the <a href="./data-deletion.html">Data Deletion Guide</a> to remove individual records or wipe all local data.
+      </p>
+
+      <h2>5. Contact Developer</h2>
+      <p>
+        For bug reports, billing questions, or feedback regarding <strong>LessonTab</strong> (<code>com.respectstudio.lessontab</code>), reach <strong>Respect Studio</strong> via the developer contact email listed on the LessonTab Google Play Store page.
+      </p>
+    </section>
+
+    <section id="tr" class="card" lang="tr">
+      <h1>Destek ve Sık Sorulan Sorular (Türkçe)</h1>
+
+      <h2>1. Pro Satın Alımını Geri Yükleme</h2>
+      <p>
+        LessonTab Pro (Ürün Kimliği: <code>pro_lifetime_unlock</code>) Google hesabınıza bağlı tek seferlik, ömür boyu bir Google Play satın alımıdır.
+      </p>
+      <ul>
+        <li>Yeni cihaza geçtiğinizde veya uygulamayı yeniden yüklediğinizde Google Play'e aynı Google hesabıyla giriş yapıp <strong>Ayarlar → Satın Alımı Geri Yükle</strong> butonuna dokunun.</li>
+        <li>Ödemeniz Google Play tarafından <strong>Beklemede (Pending)</strong> durumundaysa işlem onaylandığında Pro kilidi otomatik olarak açılır.</li>
+      </ul>
+
+      <h2>2. Şifreli Yedekleme (<code>.tutbak</code>)</h2>
+      <ul>
+        <li><strong>Yedek Alma:</strong> <strong>Ayarlar → Şifreli Yedek Oluştur (.tutbak)</strong> bölümünden hedef klasörü seçin ve bir parola belirleyin. Yedek dosyası cihazınızda AES-256-GCM ile şifrelenir.</li>
+        <li><strong>Geri Yükleme:</strong> <strong>Ayarlar → Yedekten Geri Yükle</strong> ile <code>.tutbak</code> dosyasını seçip parolanızı girin. Geri yükleme mevcut yerel verilerin üzerine yazar.</li>
+      </ul>
+      <div class="notice">
+        <strong>Önemli:</strong> LessonTab %100 çevrimdışı çalıştığı ve sunucu tutmadığı için unutulan yedek parolaları geri getirilemez. Parolanızı güvenli bir yerde saklayın.
+      </div>
+
+      <h2>3. Paketler, Telafiler ve Bakiye</h2>
+      <ul>
+        <li><strong>Paket İşleyişi:</strong> Paket modundaki öğrenciler dersi en eski aktif paketten düşer. Dersler tamamlandığında istediğiniz zaman yeni paket ekleyebilirsiniz.</li>
+        <li><strong>Paket İptal / Silme:</strong> Bağlı dersi olmayan paket tamamen silinir; bağlı dersi bulunan paket ise <strong>İptal Edildi</strong> olarak işaretlenir ve borç hesabından düşülür.</li>
+        <li><strong>Ödeme Bilgileri (IBAN):</strong> <strong>Ayarlar → Ödeme Bilgileri</strong> alanına alıcı adı ve IBAN girdiğinizde, yalnızca ödenmemiş borcu olan öğrencilerin WhatsApp ve PDF özetlerinin altına otomatik eklenir.</li>
+      </ul>
+
+      <h2>4. Gizlilik ve Veri Silme</h2>
+      <p>
+        Tüm kayıtlar yalnızca cihazınızda saklanır. Ayrıntılar için <a href="./privacy-policy.html">Gizlilik Politikası</a> ve <a href="./data-deletion.html">Veri Silme Rehberi</a> sayfalarını inceleyebilirsiniz.
+      </p>
+
+      <h2>5. Geliştirici İletişimi</h2>
+      <p>
+        Hata bildirimi, faturalandırma soruları veya geri bildirimleriniz için <strong>Respect Studio</strong>'ya Google Play Store'daki LessonTab uygulama sayfasında yer alan geliştirici iletişim e-postası üzerinden ulaşabilirsiniz.
+      </p>
+    </section>
+
+    <footer class="footer">
+      LessonTab • Respect Studio • <a href="./privacy-policy.html">Privacy Policy</a> • <a href="./data-deletion.html">Data Deletion</a>
+    </footer>
+  </main>
+</body>
+</html>

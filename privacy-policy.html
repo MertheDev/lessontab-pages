@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy / Gizlilik Politikası — LessonTab</title>
+  <meta name="description" content="Official Privacy Policy for LessonTab (com.respectstudio.lessontab) by Respect Studio." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #0f172a;
+      --pill-bg: #e0e7ff;
+      --pill-text: #1e293b;
+      --ok-bg: #d1fae5;
+      --ok-text: #065f46;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080d18;
+        --surface: #101828;
+        --surface-alt: #131d30;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --border: #233046;
+        --primary: #60a5fa;
+        --pill-bg: #1e3a8a;
+        --pill-text: #dbeafe;
+        --ok-bg: #064e3b;
+        --ok-text: #a7f3d0;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .back-link {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .lang-pills {
+      display: flex;
+      gap: 8px;
+    }
+    .pill {
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      border: 1px solid var(--border);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .status-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 18px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    strong { color: var(--text); }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    .footer a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <a class="back-link" href="./index.html">← LessonTab Home</a>
+      <div class="lang-pills">
+        <a class="pill" href="#en">English</a>
+        <a class="pill" href="#tr">Türkçe</a>
+      </div>
+    </nav>
+
+    <header class="card">
+      <span class="status-badge">100% OFFLINE • ZERO DATA COLLECTION</span>
+      <h1>Privacy Policy / Gizlilik Politikası — LessonTab</h1>
+      <p class="subtitle">
+        <strong>Developer:</strong> Respect Studio •
+        <strong>Package ID:</strong> <code>com.respectstudio.lessontab</code> •
+        <strong>Effective Date:</strong> 2026-12-01
+      </p>
+    </header>
+
+    <section id="en" class="card" lang="en">
+      <h1>Privacy Policy (English)</h1>
+      <p>
+        LessonTab is built as a strictly offline, ad-free lesson and payment ledger for independent private tutors.
+      </p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <ul>
+        <li>LessonTab <strong>does not collect, transmit, sell, or store</strong> any personal data on external servers.</li>
+        <li>LessonTab contains <strong>zero advertising SDKs</strong>, <strong>zero analytics SDKs</strong>, and <strong>zero third-party tracking libraries</strong>.</li>
+        <li>The Android application manifest requests <strong>no</strong> <code>INTERNET</code>, contacts, location, microphone, or camera permissions.</li>
+      </ul>
+
+      <h2>2. Local Data Stored on Your Device</h2>
+      <p>
+        All data you enter stays exclusively inside your device's private application storage (<code>lessontab.db</code> Room SQLite database and <code>lessontab_prefs</code> preferences):
+      </p>
+      <ul>
+        <li>Student names, parent/contact names, phone numbers, billing modes, lesson rates, and notes</li>
+        <li>Lesson packages, completed/cancelled/makeup lesson records, and payment history</li>
+        <li>App preferences (currency, Light/Dark/System theme) and optional tutor payout details (recipient name / IBAN) appended to unpaid summaries</li>
+      </ul>
+      <p>
+        Android cloud auto-backup and device transfer of the local database and billing preferences are explicitly disabled (<code>android:allowBackup="false"</code> with exclusion rules for <code>lessontab.db*</code> and <code>lessontab_billing.xml</code>).
+      </p>
+
+      <h2>3. Google Play Billing (Optional Pro Unlock)</h2>
+      <ul>
+        <li>LessonTab offers an optional one-time in-app purchase (<strong>LessonTab Pro</strong>, Product ID <code>pro_lifetime_unlock</code>).</li>
+        <li>Payment processing and entitlement verification are handled exclusively by Google Play through the Google Play Billing Library.</li>
+        <li>LessonTab never accesses, processes, or stores credit card or banking credentials, and stores only a local boolean unlock flag (<code>lessontab_billing</code>).</li>
+      </ul>
+
+      <h2>4. User-Initiated Sharing &amp; Encrypted Backups</h2>
+      <ul>
+        <li><strong>WhatsApp Summaries &amp; PDF Statements:</strong> Generated locally on-device and shared only when you explicitly tap share and choose a target app. Temporary PDFs stored in app cache older than 24 hours are automatically deleted.</li>
+        <li><strong>Encrypted Backups (<code>.tutbak</code>):</strong> Created locally using AES-256-GCM encryption (<code>PBKDF2WithHmacSHA256</code>) with your chosen password via Android's Storage Access Framework (<code>CreateDocument</code> / <code>OpenDocument</code>).</li>
+      </ul>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li>Edit or permanently delete any individual student (along with all linked packages, lessons, and payments) from the Edit Student screen.</li>
+        <li>Permanently delete <strong>all local data</strong> at once from <strong>Settings → Delete All Local Data</strong>, or uninstall the app. See our <a href="./data-deletion.html">Data Deletion Guide</a> for details.</li>
+      </ul>
+    </section>
+
+    <section id="tr" class="card" lang="tr">
+      <h1>Gizlilik Politikası (Türkçe)</h1>
+      <p>
+        LessonTab, özel ders eğitmenleri için tamamen çevrimdışı ve reklamsız bir ders ve bakiye takip defteri olarak geliştirilmiştir.
+      </p>
+
+      <h2>1. Toplamadığımız Veriler</h2>
+      <ul>
+        <li>LessonTab harici sunuculara <strong>hiçbir kişisel veri toplamaz, iletmez, satmaz veya depolamaz</strong>.</li>
+        <li>Uygulamada <strong>hiçbir reklam SDK'sı</strong>, <strong>analitik aracı</strong> veya <strong>üçüncü taraf takip kütüphanesi</strong> bulunmaz.</li>
+        <li>Uygulama bildiriminde <code>INTERNET</code>, rehber, konum, mikrofon veya kamera izni yer almaz.</li>
+      </ul>
+
+      <h2>2. Cihazınızda Yerel Olarak Saklanan Veriler</h2>
+      <p>
+        Girdiğiniz tüm kayıtlar yalnızca cihazınızın özel uygulama alanında (<code>lessontab.db</code> SQLite veritabanı ve <code>lessontab_prefs</code> tercihleri) tutulur:
+      </p>
+      <ul>
+        <li>Öğrenci adları, veli iletişim adları ve telefon numaraları, ücretlendirme modu, ders ücreti ve notlar</li>
+        <li>Ders paketleri, yapılan/iptal/telafi ders kayıtları ve ödeme geçmişi</li>
+        <li>Uygulama tercihleri (para birimi, Açık/Koyu/Sistem görünümü) ve isteğe bağlı olarak ödenmemiş borç özetlerine eklenen alıcı adı / IBAN bilgisi</li>
+      </ul>
+      <p>
+        Yerel veritabanı ve faturalandırma tercihlerinin Android otomatik bulut yedeğine ve cihaz aktarımına dahil edilmesi kapalıdır (<code>android:allowBackup="false"</code>; <code>lessontab.db*</code> ve <code>lessontab_billing.xml</code> hariç tutulmuştur).
+      </p>
+
+      <h2>3. Google Play Faturalandırma (İsteğe Bağlı Pro Kilidi)</h2>
+      <ul>
+        <li>LessonTab isteğe bağlı tek seferlik bir uygulama içi satın alma (<strong>LessonTab Pro</strong>, Ürün Kimliği <code>pro_lifetime_unlock</code>) sunar.</li>
+        <li>Ödeme işlemi ve lisans doğrulaması doğrudan Google Play Faturalandırma Kütüphanesi üzerinden Google Play tarafından yürütülür.</li>
+        <li>Uygulama kredi kartı veya banka bilgilerinize erişmez; yalnızca yerel Pro erişim durumunu (<code>lessontab_billing</code>) saklar.</li>
+      </ul>
+
+      <h2>4. Kullanıcı Kontrollü Paylaşım ve Şifreli Yedekleme</h2>
+      <ul>
+        <li><strong>WhatsApp ve PDF Özetleri:</strong> Cihazınızda yerel olarak üretilir ve yalnızca siz paylaş butonuna bastığınızda seçtiğiniz uygulama üzerinden paylaşılır. Uygulama önbelleğindeki 24 saatten eski geçici PDF dosyaları otomatik silinir.</li>
+        <li><strong>Şifreli Yedekler (<code>.tutbak</code>):</strong> Belirlediğiniz parola ile AES-256-GCM (<code>PBKDF2WithHmacSHA256</code>) kullanılarak cihaz içinde şifrelenir ve Android Dosya Seçici (SAF) üzerinden seçtiğiniz konuma kaydedilir.</li>
+      </ul>
+
+      <h2>5. Veri Saklama ve Silme Hakkı</h2>
+      <ul>
+        <li>Dilediğiniz öğrenciyi (bağlı tüm paket, ders ve ödemeleriyle birlikte) Öğrenciyi Düzenle ekranından kalıcı olarak silebilirsiniz.</li>
+        <li><strong>Ayarlar → Tüm Yerel Verileri Sil</strong> seçeneğiyle tüm yerel kayıtları tek seferde kalıcı olarak silebilir veya uygulamayı kaldırabilirsiniz. Ayrıntılar için <a href="./data-deletion.html">Veri Silme Rehberi</a> sayfasına bakın.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      LessonTab • Respect Studio • <a href="./data-deletion.html">Data Deletion / Veri Silme</a> • <a href="./support.html">Support / Destek</a>
+    </footer>
+  </main>
+</body>
+</html>
